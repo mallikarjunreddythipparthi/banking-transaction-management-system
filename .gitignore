@@ -1,0 +1,20 @@
+# Runtime generated data and exports (never commit credentials or customer records)
+data/
+reports/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and test artifacts
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Temporary and OS files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
