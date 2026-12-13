@@ -1,10 +1,10 @@
-# Banking & Transaction Management System (Project 18)
+# Banking & Transaction Management System  
 
 ## 1. Project Details
 
 | Field | Details |
 |---|---|
-| **Project ID & Title** | Project 18 — Banking & Transaction Management System |
+| **Project ID & Title** | Project — Banking & Transaction Management System |
 | **Student Name** | Thipparthi Mallikarjun Reddy |
 | **Registration ID** | CGH4538 |
 | **Batch** | PFS-69 (Python Full Stack) |
