@@ -37,7 +37,6 @@ BANKING & TRANSACTION MANAGEMENT SYSTEM/
 │   └── exceptions.py     # Custom domain and storage exceptions
 ├── tests/
 │   └── test_banking.py   # Isolated unittest suite (21 tests)
-├── docs/                 # Design doc, test matrix, slide outline, viva guide
 ├── data/                 # Created on first run (ignored by Git)
 └── reports/              # Created on JSON export (ignored by Git)
 ```
@@ -94,4 +93,3 @@ Account No     Customer ID   Type              Balance Status
 
 - **Standard Library Extras:** Alongside core Python concepts (OOP, regex `re.fullmatch`, `json`, `datetime`, custom exceptions), this project uses `hashlib`, `secrets`, `getpass`, `os`, `tempfile`, and `copy` specifically for password hashing, hidden input, and safe file replacement.
 - **Scope Limits:** Built for a single local operator running one instance at a time; no multi-user locking, real payments, transfers, interest, or database engine.
-- **Contribution & Docs:** Built by Thipparthi Mallikarjun Reddy (`CGH4538`) with AI-assisted coding and review guidance (Antigravity). Detailed architecture, slide outline, and viva prep are in [docs/project_design.md](docs/project_design.md), [docs/presentation_outline.md](docs/presentation_outline.md), and [docs/video_and_viva_guide.md](docs/video_and_viva_guide.md).
