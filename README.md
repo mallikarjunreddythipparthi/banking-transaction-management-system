@@ -1,9 +1,9 @@
 # Banking & Transaction Management System
 
-A Python console application built for **Project 18** to simulate core banking operations for a single administrator using local JSON storage—no database or third-party packages required.
+A Python console application built for **Project** to simulate core banking operations for a single administrator using local JSON storage—no database or third-party packages required.
 
 - **Student:** Thipparthi Mallikarjun Reddy (`CGH4538`, Batch `PFS-69`, Solo Project)
-- **Trainer:** `[TBD — Confirm Trainer Name Before Submission]`
+- **Trainer:** `[Jani Basha Shaik]`
 - **Repository:** https://github.com/mallikarjunreddythipparthi/banking-transaction-management-system
 - **Tested On:** Python 3.11.3 (Windows)
 
